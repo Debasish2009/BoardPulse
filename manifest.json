@@ -1,0 +1,9 @@
+{
+  "name": "BoardPulse CBSE 2027",
+  "short_name": "BoardPulse",
+  "description": "CBSE Class 10 & 12 2027 Board Exam Countdown, Practical Tracker, and Adaptive Study Planner",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#4f46e5"
+}
